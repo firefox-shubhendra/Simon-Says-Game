@@ -1,0 +1,81 @@
+body{
+    text-align:  center;
+
+}
+
+.btn{
+    height: 150px;
+    width:  150px;
+    border-radius: 20%;
+    border: 10px solid black;
+    margin: 1rem;
+}
+
+.btn_container{
+    display: flex;
+    justify-content:  center;
+
+}
+ 
+.yellow{
+    background-color: #f99b45;
+}
+.red{
+    background-color: #d95980;
+
+}
+.purple{
+    background-color:  #819ff9;
+
+}
+.green{
+    background-color: #63aac0;
+}
+
+.flash{
+    background-color: white;
+}
+
+.userFlash{
+    background-color: green;
+}
+
+
+ .anime {
+  position: relative;
+  max-width: 420px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 16px;
+  background: #fff;
+  z-index: 1;
+}
+
+.start-anim::before {
+  content: "";
+  position: absolute;
+  inset: -3px;
+  border-radius: 18px;
+  background: linear-gradient(
+    90deg,
+    red,
+    yellow,
+    lime,
+    cyan,
+    blue,
+    magenta,
+    red
+  );
+  background-size: 400% 400%;
+  animation: runBorder 4s linear infinite;
+  z-index: -1;
+}
+
+@keyframes runBorder {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 400% 50%;
+  }
+}
